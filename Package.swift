@@ -66,12 +66,12 @@ let package = Package(
             path: "Sources/QChat",
             linkerSettings: commonLinkerSettings
         ),
-        remoteBinary("NIMSDK", url: "https://yx-web-nosdn.netease.im/package/1796371102958/NIM_iOS_SDK_v9.21.20_43a881e/NIMSDK.xcframework.zip", checksum: "e589a751b4b575c65c3649014a667b4f17323703b4978013ecc73b4ea2ee10fd"),
-        remoteBinary("NIMSocketRocket", url: "https://yx-web-nosdn.netease.im/package/1796371102958/NIM_iOS_SDK_v9.21.20_43a881e/NIMSocketRocket.xcframework.zip", checksum: "3b396a8741ddec3bc10c8050b57373e3bfc82e5ad96e8e97887a6b9b72aa7ec8"),
-        remoteBinary("NIMQuic", url: "https://yx-web-nosdn.netease.im/package/1796371102958/NIM_iOS_SDK_v9.21.20_43a881e/NIMQuic.xcframework.zip", checksum: "ac398fbbe74d65dbd3e69545b45b34ed9d6152a22efc5d545e43164d22492970"),
-        remoteBinary("NIMHA", url: "https://yx-web-nosdn.netease.im/package/1796371102958/NIM_iOS_SDK_v9.21.20_43a881e/NIMHA.xcframework.zip", checksum: "0cfaf84054802fe6734bc277bd323f649b77fc25fe267e719b1e32c3d016eb9e"),
-        remoteBinary("NIMAWSCore", url: "https://yx-web-nosdn.netease.im/package/1796371102958/NIM_iOS_SDK_v9.21.20_43a881e/NIMAWSCore.xcframework.zip", checksum: "5ff3fa1ce2f323f67330d239c8e37ad55741d15d0207f79f14ff86dc64015e21"),
-        remoteBinary("NIMAWSS3", url: "https://yx-web-nosdn.netease.im/package/1796371102958/NIM_iOS_SDK_v9.21.20_43a881e/NIMAWSS3.xcframework.zip", checksum: "2276cffa73aa506230aef7e56ad0a8cac550849255dfa4b3d3bb4aff6fc266ee"),
-        remoteBinary("NIMQChat", url: "https://yx-web-nosdn.netease.im/package/1796371102958/NIM_iOS_SDK_v9.21.20_43a881e/NIMQChat.xcframework.zip", checksum: "837c2d5f3a9c36695018e0c1c874ff7dd70a8104820cfadba1de6f95d1b5825f"),
+        remoteBinary("NIMSDK", url: "https://yx-web-nosdn.netease.im/package/1798535810144/NIM_iOS_SDK_v9.21.21_7187b04/NIMSDK.xcframework.zip", checksum: "88e77b2c246924d0b770d4539417613ff4ce4e0e9d97f3bb89ef03150c857421"),
+        remoteBinary("NIMSocketRocket", url: "https://yx-web-nosdn.netease.im/package/1798535810144/NIM_iOS_SDK_v9.21.21_7187b04/NIMSocketRocket.xcframework.zip", checksum: "876fea9a8af7bb72cd5c4f9791a4f5b2fa262874f4bdc17a675023cc7b834a06"),
+        remoteBinary("NIMQuic", url: "https://yx-web-nosdn.netease.im/package/1798535810144/NIM_iOS_SDK_v9.21.21_7187b04/NIMQuic.xcframework.zip", checksum: "967fcb733fee7769ee3c27badc2b0a40444b04be86b246f28e92df094e954252"),
+        remoteBinary("NIMHA", url: "https://yx-web-nosdn.netease.im/package/1798535810144/NIM_iOS_SDK_v9.21.21_7187b04/NIMHA.xcframework.zip", checksum: "7ef1b13ea01a26a47ecb408d75be370d0c6a0a8aa164d51570b0a581fdd2fb7b"),
+        remoteBinary("NIMAWSCore", url: "https://yx-web-nosdn.netease.im/package/1798535810144/NIM_iOS_SDK_v9.21.21_7187b04/NIMAWSCore.xcframework.zip", checksum: "8098483275f255bede94dae598c9d58da59f0ce2c83c594a2e12f17ad214e1bb"),
+        remoteBinary("NIMAWSS3", url: "https://yx-web-nosdn.netease.im/package/1798535810144/NIM_iOS_SDK_v9.21.21_7187b04/NIMAWSS3.xcframework.zip", checksum: "1ebb86d2758b2e530667a18805aaff20b637136eac726d978dae9eee843e06bd"),
+        remoteBinary("NIMQChat", url: "https://yx-web-nosdn.netease.im/package/1798535810144/NIM_iOS_SDK_v9.21.21_7187b04/NIMQChat.xcframework.zip", checksum: "c2bf78f1d1e04a773365565c75b6df83ba39d2e41c84d80f7a218a59eee0c7a2"),
     ]
 )
